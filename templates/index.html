@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop Recommendation System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>🌱 Smart Crop Recommendation</h1>
+    <p>Machine Learning Based Agriculture Assistant</p>
+</header>
+
+<main class="container">
+
+    <h2>Enter Soil and Climate Details</h2>
+    <p class="subtitle">Provide the required values to find a suitable crop.</p>
+
+    <form action="/predict" method="POST">
+
+        <div class="form-grid">
+
+            <div class="form-group">
+                <label>Nitrogen (N)</label>
+                <input type="number" step="any" name="nitrogen" required>
+            </div>
+
+            <div class="form-group">
+                <label>Phosphorus (P)</label>
+                <input type="number" step="any" name="phosphorus" required>
+            </div>
+
+            <div class="form-group">
+                <label>Potassium (K)</label>
+                <input type="number" step="any" name="potassium" required>
+            </div>
+
+            <div class="form-group">
+                <label>Temperature (°C)</label>
+                <input type="number" step="any" name="temperature" required>
+            </div>
+
+            <div class="form-group">
+                <label>Humidity (%)</label>
+                <input type="number" step="any" name="humidity" required>
+            </div>
+
+            <div class="form-group">
+                <label>Soil pH</label>
+                <input type="number" step="any" name="ph" required>
+            </div>
+
+            <div class="form-group">
+                <label>Rainfall (mm)</label>
+                <input type="number" step="any" name="rainfall" required>
+            </div>
+
+        </div>
+
+        <button type="submit">🌾 Recommend Crop</button>
+
+    </form>
+
+    {% if prediction %}
+<div class="result">
+    <h2>🌱 Recommended Crop</h2>
+    <h1>{{ prediction }}</h1>
+
+    <p>Prediction Confidence: {{ confidence }}%</p>
+
+    <p>{{ description }}</p>
+</div>
+{% endif %}
+
+{% if history %}
+<div class="history">
+    <h2>Recent Predictions</h2>
+
+    {% for crop in history %}
+        <p>🌾 {{ crop }}</p>
+    {% endfor %}
+</div>
+{% endif %}
+
+</main>
+
+<footer>
+    <p>Crop Recommendation System | Machine Learning Project</p>
+</footer>
+
+</body>
+</html>
