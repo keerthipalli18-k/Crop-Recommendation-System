@@ -8,9 +8,6 @@ The system uses a trained Machine Learning model to predict the best crop for cu
 ## Technologies Used
 - Python
 - Flask
-<img width="960" height="564" alt="Screenshot 2026-12-04 012146" src="https://github.com/user-attachments/assets/353b1099-e703-426e-9c3d-cd322f14a3a9" />
-<img width="960" height="564" alt="Screenshot 2026-12-04 012202" src="https://github.com/user-attachments/assets/d3c4c8b7-bf8e-47e5-90ea-52f694fc81d4" />
-
 - HTML5
 - CSS3
 - JavaScript
@@ -69,6 +66,11 @@ python app.py
 ```
 
 5. Open the local website in your browser using the URL displayed in the terminal.
+
+6. 
+<img width="960" height="564" alt="Screenshot 2026-12-04 012146" src="https://github.com/user-attachments/assets/353b1099-e703-426e-9c3d-cd322f14a3a9" />
+<img width="960" height="564" alt="Screenshot 2026-12-04 012202" src="https://github.com/user-attachments/assets/d3c4c8b7-bf8e-47e5-90ea-52f694fc81d4" />
+
 
 ## Machine Learning Model
 The project uses a trained Machine Learning model to recommend suitable crops based on the input agricultural parameters.
