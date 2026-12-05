@@ -7,7 +7,10 @@ The system uses a trained Machine Learning model to predict the best crop for cu
 
 ## Technologies Used
 - Python
-- Flask
+- Flask<img width="960" height="564" alt="Screenshot 2026-12-04 012202" src="https://github.com/user-attachments/assets/e853282a-b0fa-414a-878f-ca2ac6db0aa5" />
+<img width="960" height="564" alt="Screenshot 2026-12-04 012146" src="https://github.com/user-attachments/assets/353b1099-e703-426e-9c3d-cd322f14a3a9" />
+<img width="960" height="564" alt="Screenshot 2026-12-04 012202" src="https://github.com/user-attachments/assets/d3c4c8b7-bf8e-47e5-90ea-52f694fc81d4" />
+
 - HTML5
 - CSS3
 - JavaScript
